@@ -1,0 +1,24 @@
+"""Board representation: a dict from square name ("e4") to piece letter.
+
+White pieces are upper case (KQRBNP), black pieces lower case.
+"""
+
+FILES = "abcdefgh"
+
+
+def start_position():
+    board = {}
+    back_rank = "RNBQKBNR"
+    for i, f in enumerate(FILES):
+        board[f + "1"] = back_rank[i]
+        board[f + "2"] = "P"
+        board[f + "7"] = "p"
+        board[f + "8"] = back_rank[i].lower()
+    return board
+
+
+def parse_square(square):
+    """'e4' -> (4, 3): file index and rank index, both 0-based."""
+    if len(square) != 2 or square[0] not in FILES or square[1] not in "12345678":
+        raise ValueError("bad square: " + square)
+    return FILES.index(square[0]), int(square[1]) - 1
