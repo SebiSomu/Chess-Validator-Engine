@@ -1,0 +1,6 @@
+\# Rules covered
+
+
+
+\- Board setup
+
