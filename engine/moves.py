@@ -1,0 +1,17 @@
+"""Move validation, one rule per piece."""
+
+from engine.board import parse_square
+
+
+def is_white(piece):
+    return piece.isupper()
+
+
+def knight_ok(src, dst):
+    (x1, y1), (x2, y2) = parse_square(src), parse_square(dst)
+    return sorted((abs(x1 - x2), abs(y1 - y2))) == [1, 2]
+
+
+def king_ok(src, dst):
+    (x1, y1), (x2, y2) = parse_square(src), parse_square(dst)
+    return max(abs(x1 - x2), abs(y1 - y2)) == 1
