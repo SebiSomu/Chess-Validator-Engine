@@ -16,3 +16,5 @@
 - detail 4
 - detail 5
 - Promotion (planned)
+
+- Castling (planned)
