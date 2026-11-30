@@ -15,3 +15,5 @@ def parse_fen(fen):
     return board
 def to_fen(board):
     raise NotImplementedError
+
+START_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
