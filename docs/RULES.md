@@ -11,3 +11,4 @@
 - Castling (planned for v0.4)
 - Empty squares
 - detail 1
+- detail 2
