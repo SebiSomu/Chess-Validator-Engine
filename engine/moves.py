@@ -9,7 +9,7 @@ def is_white(piece):
 
 def knight_ok(src, dst):
     (x1, y1), (x2, y2) = parse_square(src), parse_square(dst)
-    return sorted((abs(x1 - x2), abs(y1 - y2))) == [1, 2]
+    return sorted((x1 - x2, y1 - y2)) == [1, 2]
 
 
 def king_ok(src, dst):
