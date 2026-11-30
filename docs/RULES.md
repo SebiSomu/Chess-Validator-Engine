@@ -10,3 +10,4 @@
 - note 3
 - Castling (planned for v0.4)
 - Empty squares
+- detail 1
