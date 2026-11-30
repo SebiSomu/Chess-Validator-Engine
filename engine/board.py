@@ -33,3 +33,6 @@ def square_color(square):
 def distance(a, b):
     (x1, y1), (x2, y2) = parse_square(a), parse_square(b)
     return max(abs(x1 - x2), abs(y1 - y2))  # king steps
+
+def is_empty(board, square):
+    return square not in board
