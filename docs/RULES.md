@@ -4,3 +4,4 @@
 
 \- Board setup
 
+- Piece moves (no captures yet)
