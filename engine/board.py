@@ -28,3 +28,8 @@ def square_color(square):
     """a1 is dark, h1 is light."""
     x, y = parse_square(square)
     return "dark" if (x + y) % 2 == 0 else "light"
+
+
+def distance(a, b):
+    (x1, y1), (x2, y2) = parse_square(a), parse_square(b)
+    return max(abs(x1 - x2), abs(y1 - y2))  # king steps
