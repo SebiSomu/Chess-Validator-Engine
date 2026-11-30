@@ -22,3 +22,9 @@ def parse_square(square):
     if len(square) != 2 or square[0] not in FILES or square[1] not in "12345678":
         raise ValueError(f"not a square: {square!r}")
     return FILES.index(square[0]), int(square[1]) - 1
+
+
+def square_color(square):
+    """a1 is dark, h1 is light."""
+    x, y = parse_square(square)
+    return "dark" if (x + y) % 2 == 0 else "light"
