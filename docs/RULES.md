@@ -12,3 +12,4 @@
 - Empty squares
 - detail 1
 - detail 2
+- detail 3
