@@ -36,3 +36,7 @@ def distance(a, b):
 
 def is_empty(board, square):
     return square not in board
+
+
+def rank_of(square):
+    return int(square[1])
