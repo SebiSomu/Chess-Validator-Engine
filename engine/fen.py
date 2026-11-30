@@ -13,3 +13,5 @@ def parse_fen(fen):
                 board[FILES[col] + str(8 - row)] = ch
                 col += 1
     return board
+def to_fen(board):
+    raise NotImplementedError
