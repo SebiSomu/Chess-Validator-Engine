@@ -5,3 +5,6 @@
 \- Board setup
 
 - Piece moves (no captures yet)
+- note 1
+- note 2
+- note 3
