@@ -38,3 +38,6 @@ def pawn_ok(src, dst, white=True):
     if x1 != x2:
         return False
     return y2 - y1 == step or (y1 == start and y2 - y1 == 2 * step)
+
+def in_check(board, white=True):
+    return False  # TODO
