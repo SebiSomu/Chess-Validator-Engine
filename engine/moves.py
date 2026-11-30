@@ -15,3 +15,7 @@ def knight_ok(src, dst):
 def king_ok(src, dst):
     (x1, y1), (x2, y2) = parse_square(src), parse_square(dst)
     return max(abs(x1 - x2), abs(y1 - y2)) == 1
+
+def rook_ok(src, dst):
+    (x1, y1), (x2, y2) = parse_square(src), parse_square(dst)
+    return (x1 == x2) != (y1 == y2)
