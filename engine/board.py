@@ -20,5 +20,5 @@ def start_position():
 def parse_square(square):
     """'e4' -> (4, 3): file index and rank index, both 0-based."""
     if len(square) != 2 or square[0] not in FILES or square[1] not in "12345678":
-        raise ValueError("invalid square " + square)
+        raise ValueError(f"not a square: {square!r}")
     return FILES.index(square[0]), int(square[1]) - 1
